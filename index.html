@@ -1,0 +1,75 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Dr. Coffee Station | Cafeteria em Resende</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Hanken+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css"><style>
+:root{--g:#171210;--g2:#241a16;--am:#f0a640;--cr:#f3e7d3;--ma:#7da34a;--ink:#2a1d17}
+*{box-sizing:border-box;margin:0}html,body{overflow-x:clip}
+body{font-family:'Hanken Grotesk',sans-serif;background:var(--cr);color:var(--ink);font-size:17px;line-height:1.55;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Big Shoulders Display',sans-serif;text-transform:uppercase;line-height:.95;letter-spacing:.01em}
+.w{padding:72px 22px;max-width:1100px;margin:0 auto}
+.dk{background:var(--g);color:var(--cr)}.dk .k{color:var(--am)}.dk .oc h3{color:var(--am)}
+.k{font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#8a4a12;margin-bottom:14px}
+h2{font-size:clamp(44px,12vw,84px);margin-bottom:28px}
+.b{display:inline-block;background:var(--am);color:var(--g);font-weight:700;padding:15px 26px;text-decoration:none;border-radius:4px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);background:var(--g);color:var(--cr)}
+.hero .pic{aspect-ratio:4/5;overflow:hidden}.hero .pic img{width:100%;height:100%;object-fit:cover}
+.hero .tx{padding:40px 22px 56px}.hero h1{font-size:clamp(56px,17vw,120px);color:var(--cr)}.hero h1 span{color:var(--am)}
+.hero p{margin:20px 0 28px;max-width:34ch;font-size:19px}
+.nota{background:var(--am);color:var(--g);text-align:center;padding:26px 22px;font-family:'Big Shoulders Display';font-size:30px;text-transform:uppercase;font-weight:900}
+.cards{display:grid;gap:34px;grid-template-columns:minmax(0,1fr)}
+.card{background:#fff8ec;border-radius:6px;overflow:hidden;box-shadow:0 2px 0 #d9c4a2}
+.card .pic{aspect-ratio:4/5;overflow:hidden}.card .pic img{width:100%;height:100%;object-fit:cover}
+.ct{padding:22px}.ct h3{font-size:38px;margin-bottom:8px}.ct p{margin-bottom:18px}
+.frase{font-family:'Big Shoulders Display';font-size:clamp(40px,11vw,80px);line-height:1;text-transform:uppercase;font-weight:900}
+.oc{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}.oc div{border-top:2px solid var(--am);padding-top:14px}.oc h3{font-size:34px;color:#8a4a12;margin-bottom:6px}
+.casa .pic{margin-top:26px;aspect-ratio:4/5;overflow:hidden;border-radius:6px}.casa .pic img{width:100%;height:100%;object-fit:cover}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.gal img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:4px}
+blockquote{background:var(--g2);padding:26px;margin-bottom:20px;border-left:4px solid var(--am)}blockquote p{font-size:19px}blockquote footer{margin-top:14px;color:var(--am);font-weight:700;font-size:14px}
+form{background:#fff8ec;padding:24px;border-radius:6px}fieldset{border:0;padding:0;margin-bottom:16px}legend{font-family:'Big Shoulders Display';font-size:32px;text-transform:uppercase;margin-bottom:12px}
+form label{display:block;padding:14px;border:2px solid #d9c4a2;margin-bottom:8px;border-radius:4px;cursor:pointer}
+form label:has(input[type=checkbox]:checked){background:var(--g);color:var(--cr);border-color:var(--g)}form label:has(:focus-visible){outline:3px solid var(--am)}
+form input[type=text]{width:100%;padding:14px;border:2px solid #d9c4a2;border-radius:4px;font:inherit;margin:8px 0 16px}
+[data-msg]{background:#efe0c6;padding:14px;margin-bottom:16px;border-radius:4px;font-size:15px}
+details{border-bottom:1px solid #5a4636;padding:18px 0}summary{font-weight:700;font-size:19px;cursor:pointer}details p{margin-top:10px}
+.hr{display:grid;gap:0}.hr div{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid #d9c4a2}
+footer.f{background:var(--g);color:var(--cr);padding:56px 22px 90px;text-align:center}
+.fix{position:fixed;left:14px;right:14px;bottom:14px;text-align:center;transform:translateY(170%);transition:transform .3s;z-index:9}.fix.on{transform:none}
+@media(min-width:800px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:90vh}.hero .pic{aspect-ratio:auto}.hero .tx{align-self:center;padding:60px}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.oc{grid-template-columns:repeat(3,minmax(0,1fr))}.gal{grid-template-columns:repeat(4,minmax(0,1fr))}.fix{display:none}}
+</style></head><body>
+<header class="hero"><div class="pic"><img src="img/sand-full.jpg" alt="Sanduíche no croissant" data-abre="0"></div>
+<div class="tx"><p class="k" style="color:var(--am)" data-abre="1">Cafeteria em Resende</p><h1 data-abre="2">Dr. Coffee <span>Station</span></h1>
+<p data-abre="3">Café, croissant e uma mesa para ficar. Escolha o que vai hoje e peça pelo WhatsApp.</p>
+<div data-abre="4"><a data-btn class="b" href="#pedido">Montar meu pedido</a></div></div></header>
+<div class="nota">Nota 5 no Google &middot; 43 avaliações</div>
+<section class="w"><p class="k">Para pedir hoje</p><h2>Seis motivos para passar aqui</h2><div class="cards"><article class="card"><div class="pic" data-entra="foto"><img src="img/sand-full.jpg" alt="Sanduíche no croissant" loading="lazy"></div><div class="ct"><h3>Sanduíche no croissant</h3><p>Para o almoço rápido ou o lanche que vira refeição.</p><a data-btn class="b" href="https://wa.me/5524981515496?text=Oi%2C%20Dr.%20Coffee%20Station%21%20Vim%20pelo%20site%20e%20quero%20o%20sandu%C3%ADche%20no%20croissant.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card"><div class="pic" data-entra="foto"><img src="img/crois.jpg" alt="Croissant com chocolate" loading="lazy"></div><div class="ct"><h3>Croissant com chocolate</h3><p>Doce, recheado e feito para dividir (ou não).</p><a data-btn class="b" href="https://wa.me/5524981515496?text=Oi%2C%20Dr.%20Coffee%20Station%21%20Vim%20pelo%20site%20e%20quero%20o%20croissant%20com%20chocolate.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card"><div class="pic" data-entra="foto"><img src="img/frappe.jpg" alt="Frappé com chantilly" loading="lazy"></div><div class="ct"><h3>Frappé com chantilly</h3><p>Para a tarde quente de Resende.</p><a data-btn class="b" href="https://wa.me/5524981515496?text=Oi%2C%20Dr.%20Coffee%20Station%21%20Vim%20pelo%20site%20e%20quero%20o%20frapp%C3%A9%20com%20chantilly.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card"><div class="pic" data-entra="foto"><img src="img/latte.jpg" alt="Café com arte no leite" loading="lazy"></div><div class="ct"><h3>Café com arte no leite</h3><p>Para a pausa que pede cinco minutos de calma.</p><a data-btn class="b" href="https://wa.me/5524981515496?text=Oi%2C%20Dr.%20Coffee%20Station%21%20Vim%20pelo%20site%20e%20quero%20um%20caf%C3%A9%20com%20leite.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card"><div class="pic" data-entra="foto"><img src="img/matcha.jpg" alt="Matcha com laranja" loading="lazy"></div><div class="ct"><h3>Matcha com laranja</h3><p>Gelado, verde e diferente do café de sempre.</p><a data-btn class="b" href="https://wa.me/5524981515496?text=Oi%2C%20Dr.%20Coffee%20Station%21%20Vim%20pelo%20site%20e%20quero%20o%20matcha%20com%20laranja.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card"><div class="pic" data-entra="foto"><img src="img/balcao.jpg" alt="Café e uma fatia" loading="lazy"></div><div class="ct"><h3>Café e uma fatia</h3><p>Do balcão para a mesa, no seu ritmo.</p><a data-btn class="b" href="https://wa.me/5524981515496?text=Oi%2C%20Dr.%20Coffee%20Station%21%20Vim%20pelo%20site%20e%20quero%20um%20caf%C3%A9%20com%20uma%20fatia.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></section>
+<section class="dk"><div class="w"><p class="frase" data-palavras>Café bom pede conversa boa, e conversa boa pede uma mesa sem pressa.</p></div></section>
+<section class="w"><p class="k">Quando vir</p><h2>Qualquer hora do dia combina</h2><div class="oc">
+<div><h3>Pausa do trabalho</h3><p>Um café e um croissant entre uma reunião e outra.</p></div>
+<div><h3>Encontro com calma</h3><p>Mesa para conversar sem relógio, como contam as avaliações.</p></div>
+<div><h3>Sábado de manhã</h3><p>Abrimos até 13h para o café do fim de semana.</p></div></div></section>
+<section class="dk casa"><div class="w"><p class="k">A casa</p><h2>Do balcão para a sua mesa</h2><p>Fica na Av. Luiz Dias Martins, 73, no Parque Ipiranga. Chegou, escolheu no balcão e sentou.</p><div class="pic" data-entra="foto"><img src="img/balcao.jpg" alt="Café e fatia no balcão" loading="lazy"></div></div></section>
+<section class="w"><p class="k">Galeria</p><h2>O que sai do balcão</h2><div class="gal"><img src="img/sand-sq.jpg" alt="Dr. Coffee Station" loading="lazy"><img src="img/frappe-top.jpg" alt="Dr. Coffee Station" loading="lazy"><img src="img/latte-art.jpg" alt="Dr. Coffee Station" loading="lazy"><img src="img/crois-choc.jpg" alt="Dr. Coffee Station" loading="lazy"><img src="img/matcha-top.jpg" alt="Dr. Coffee Station" loading="lazy"><img src="img/bolo.jpg" alt="Dr. Coffee Station" loading="lazy"><img src="img/frappe-low.jpg" alt="Dr. Coffee Station" loading="lazy"><img src="img/matcha-low.jpg" alt="Dr. Coffee Station" loading="lazy"></div></section>
+<section class="dk"><div class="w"><p class="k">Quem já passou por aqui</p><h2>Quem deu 5 estrelas</h2><blockquote><p>Excelente descoberta em Resende. Café na prensa MARAVILHOSO. A toast de bacon com ovos também é deliciosa, destaque para o pão, muito gostoso e crocante. O pão de queijo é um acontecimento de tão bom hahaha. Para finalizar, um croissant de morango e nutella sem miséria de morango. Muuuuito bem recheado. Esse, para dividir, pois é ENORME! Amei e vou voltar mais vezes!</p><footer>Camila G., 5 estrelas no Google</footer></blockquote><blockquote><p>Um dos melhores sanduíches que já comi! O de pastrami estava simplesmente incrível. Carne muito saborosa, pão tostado e uma combinação excelente.<br><br>Também experimentei a tônica com café, que foi uma ótima surpresa!<br><br>Com certeza, um lugar que vale a visita. Recomendo!</p><footer>Rodrigo A., 5 estrelas no Google</footer></blockquote><blockquote><p>É um lugar de que gostamos muito! A comida é de ótima qualidade, o atendimento é excelente e o ambiente é calmo e agradável, perfeito para conversar. Recomendamos!</p><footer>Margarete P., 5 estrelas no Google</footer></blockquote><blockquote><p>Lugar muito agradável. Atendimento impecável. Um bom lugar para sentar e conversar com calma.</p><footer>Antônio C., 5 estrelas no Google</footer></blockquote></div></section>
+<section class="w" id="pedido"><p class="k">Monte o pedido</p><h2>Escolha e mande</h2>
+<form data-pedido="5524981515496" data-oi="Oi, Dr. Coffee Station! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>O que vai hoje?</legend>
+<label><input type="checkbox" value="sanduíche no croissant" checked> Sanduíche no croissant</label>
+<label><input type="checkbox" value="croissant com chocolate"> Croissant com chocolate</label>
+<label><input type="checkbox" value="frappé"> Frappé</label>
+<label><input type="checkbox" value="café com leite"> Café com leite</label>
+<label><input type="checkbox" value="matcha com laranja"> Matcha com laranja</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Dr. Coffee Station! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="b" href="https://wa.me/5524981515496" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></section>
+<section class="dk"><div class="w"><p class="k">Dúvidas</p><h2>Perguntas rápidas</h2>
+<details><summary>Como faço o pedido?</summary><p>Marque o que quer no monte o pedido e envie no WhatsApp. A mensagem já vai pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Pergunte no WhatsApp, a equipe passa os valores do dia.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>Segunda a sexta, das 9h às 18h. Sábado, das 9h às 13h. Domingo fechado.</p></details>
+<details><summary>Dá para ir até aí?</summary><p>Sim, na Av. Luiz Dias Martins, 73, Parque Ipiranga, Resende.</p></details></div></section>
+<section class="w"><p class="k">Horário e endereço</p><h2>Venha tomar um café</h2><div class="hr"><div><span>Segunda a sexta</span><b>9h às 18h</b></div><div><span>Sábado</span><b>9h às 13h</b></div><div><span>Domingo</span><b>Fechado</b></div></div>
+<p style="margin:22px 0">Av. Luiz Dias Martins, 73, Parque Ipiranga, Resende - RJ</p><a data-btn class="b" href="https://wa.me/5524981515496" target="_blank" rel="noopener">Chamar no WhatsApp</a></section>
+<footer class="f">Dr. Coffee Station &middot; Resende, RJ</footer>
+<a data-btn class="b fix" id="fix" href="#pedido">Montar meu pedido</a>
+<script>addEventListener('scroll',()=>document.getElementById('fix').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
